@@ -42,12 +42,9 @@ status and platform notes are in
 
 ## Install notes
 
-- **macOS:** open the DMG and drag **OJP IDE** into **Applications**. The current
-  builds are ad-hoc signed and not notarized. If macOS reports that it cannot
-  verify OJP IDE, run `xattr -dr com.apple.quarantine "/Applications/OJP IDE.app"`
-  or use **System Settings → Privacy & Security → Open Anyway**. Developer ID
-  signing and notarization require Apple credentials that are not available for
-  this build.
+- **macOS:** open the DMG and drag **OJP IDE** into **Applications**. The macOS
+  builds are Developer ID signed and notarized by Apple, so Gatekeeper accepts
+  them normally.
 - **Windows:** run the portable EXE. It is unsigned, so SmartScreen may warn. A
   signed NSIS installer and Microsoft Store package require a native Windows
   runner and signing credentials and are not part of this release.
