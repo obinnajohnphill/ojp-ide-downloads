@@ -19,31 +19,35 @@ and nothing is written without approval.
 
 ![OJP IDE agent settings with API-key cloud providers](screenshots/04-agent-settings.png)
 
+![OJP IDE integrated terminal opened from the Activity Bar](screenshots/05-terminal.png)
+
 ![OJP IDE daylight theme](screenshots/02-workspace-light.png)
 
-## Download OJP IDE 1.1.0
+## Download OJP IDE 1.1.1
 
-All files are attached to the [v1.1.0 release](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/tag/v1.1.0).
+All files are attached to the [v1.1.1 release](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/tag/v1.1.1).
 
 | Platform | File | Notes |
 | --- | --- | --- |
-| macOS (Universal) | [OJP-IDE-1.1.0-universal.dmg](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/download/v1.1.0/OJP-IDE-1.1.0-universal.dmg) | Recommended for current Macs; Apple Silicon + Intel |
-| macOS (Apple Silicon) | [OJP-IDE-1.1.0-arm64.dmg](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/download/v1.1.0/OJP-IDE-1.1.0-arm64.dmg) | arm64 |
-| macOS (Intel) | [OJP-IDE-1.1.0-x64.dmg](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/download/v1.1.0/OJP-IDE-1.1.0-x64.dmg) | x86_64 |
-| Windows x64 | [OJP-IDE-1.1.0-x64-portable.exe](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/download/v1.1.0/OJP-IDE-1.1.0-x64-portable.exe) | Portable, no installer |
-| Linux x64 | [OJP-IDE-1.1.0-x86_64.AppImage](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/download/v1.1.0/OJP-IDE-1.1.0-x86_64.AppImage) | `chmod +x`, then run |
-| Linux x64 (Debian/Ubuntu) | [OJP-IDE-1.1.0-amd64.deb](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/download/v1.1.0/OJP-IDE-1.1.0-amd64.deb) | `sudo apt install ./OJP-IDE-1.1.0-amd64.deb` |
+| macOS (Universal) | [OJP-IDE-1.1.1-universal.dmg](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/download/v1.1.1/OJP-IDE-1.1.1-universal.dmg) | Recommended for current Macs; Apple Silicon + Intel |
+| macOS (Apple Silicon) | [OJP-IDE-1.1.1-arm64.dmg](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/download/v1.1.1/OJP-IDE-1.1.1-arm64.dmg) | arm64 |
+| macOS (Intel) | [OJP-IDE-1.1.1-x64.dmg](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/download/v1.1.1/OJP-IDE-1.1.1-x64.dmg) | x86_64 |
+| Windows x64 | [OJP-IDE-1.1.1-x64-portable.exe](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/download/v1.1.1/OJP-IDE-1.1.1-x64-portable.exe) | Portable, no installer |
+| Linux x64 | [OJP-IDE-1.1.1-x86_64.AppImage](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/download/v1.1.1/OJP-IDE-1.1.1-x86_64.AppImage) | `chmod +x`, then run |
+| Linux x64 (Debian/Ubuntu) | [OJP-IDE-1.1.1-amd64.deb](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/download/v1.1.1/OJP-IDE-1.1.1-amd64.deb) | `sudo apt install ./OJP-IDE-1.1.1-amd64.deb` |
 
 ZIP archives for macOS are available on the same release. Checksums, signing
 status and platform notes are in
-[BUILD-INFO.txt](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/download/v1.1.0/BUILD-INFO.txt).
+[BUILD-INFO.txt](https://github.com/obinnajohnphill/ojp-ide-downloads/releases/download/v1.1.1/BUILD-INFO.txt).
 
 ## Install notes
 
 - **macOS:** open the DMG and drag **OJP IDE** into **Applications**. The current
-  builds are ad-hoc signed and not notarized, so macOS may ask you to right-click
-  → **Open** the first time. Developer ID signing and notarization require Apple
-  credentials that are not available for this build.
+  builds are ad-hoc signed and not notarized. If macOS reports that it cannot
+  verify OJP IDE, run `xattr -dr com.apple.quarantine "/Applications/OJP IDE.app"`
+  or use **System Settings → Privacy & Security → Open Anyway**. Developer ID
+  signing and notarization require Apple credentials that are not available for
+  this build.
 - **Windows:** run the portable EXE. It is unsigned, so SmartScreen may warn. A
   signed NSIS installer and Microsoft Store package require a native Windows
   runner and signing credentials and are not part of this release.
